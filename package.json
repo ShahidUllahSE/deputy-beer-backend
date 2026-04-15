@@ -4,9 +4,9 @@
   "description": "Backend API for Deputy Beer UTC Campaign",
   "main": "dist/server.js",
   "scripts": {
-    "start": "node dist/server.js",
-    "dev": "nodemon --exec ts-node server.ts",
-    "build": "tsc",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && nodemon --exec ts-node server.ts",
+    "build": "node init && tsc",
     "clean": "rimraf dist",
     "seed": "ts-node scripts/seedQRCodes.ts",
     "migrate": "ts-node scripts/migrateQRCodes.ts",
@@ -28,6 +28,7 @@
     "express": "^4.21.2",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.9.2",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^6.9.16"
   },
   "devDependencies": {
